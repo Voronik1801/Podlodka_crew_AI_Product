@@ -22,7 +22,8 @@
 2. Синтетический CustDev — `skill-synthetic-custdev.md` (готовые персоны по ролям — в `SKILL/`)
 3. Целевой market scan — `skill-market-scan.md` (нужен инструмент с web-поиском, иначе цифры будут галлюцинацией)
 4. Записать полный `DL-N` в `decision-log.md` по шаблону `skill-decision-log.md`
-5. Обновить строку этого `DL-N` в `CLAUDE.md → Decision Log Index` — петля замкнулась
+5. Обновить строку этого `DL-N` в `CLAUDE.md → Decision Log Index`
+6. Обновить сквозной бэклог — `HypothesisBacklog.md` и `HypothesisBacklog_v2.md` разом — петля замкнулась
 
 ## Структура файлов
 

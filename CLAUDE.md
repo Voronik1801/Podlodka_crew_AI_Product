@@ -137,8 +137,9 @@ Product builder doing AI transformation inside banks. I find roles with measurab
 3. **Targeted market scan** using `skill-market-scan.md` → deep report on the specific hypothesis: TAM, players, trends, gaps — all with sources (different from step 0 — this is narrow, not broad)
 4. Record the outcome per `skill-decision-log.md` as a full `DL-N` entry in **`decision-log.md`** (canonical)
 5. Add/update the one-line row for that `DL-N` in the `## Decision Log Index` below → so the next session inherits current state without loading the full log
+6. **Update the cross-role backlog** — `HypothesisBacklog.md` (full scoreboard) **and** `HypothesisBacklog_v2.md` (compact ID+ICE view), both together. Added 04.09.2026: the backlog went stale twice in a row (13.08→26.08 and 26.08→04.09, the second time across two live interviews and 13 DL entries) precisely because this step was missing from the list — see `HypothesisBacklog.md` → «Проблемы данных», п.5
 
-One full cycle is ~3 hours. The loop is closed when the full entry lives in `decision-log.md` **and** its index row lives here.
+One full cycle is ~3 hours. The loop is closed when the full entry lives in `decision-log.md`, its index row lives here, **and both backlog files reflect the new/changed ICE**.
 
 ## Files and their roles
 
